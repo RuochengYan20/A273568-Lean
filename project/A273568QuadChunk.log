@@ -1,0 +1,2 @@
+'Sun273568.Quad.chain' depends on axioms: [propext, Quot.sound]
+A273568QuadChunk exit=0 peak=2088MB seconds=9.5

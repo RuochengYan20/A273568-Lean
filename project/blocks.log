@@ -1,0 +1,73 @@
+Lean kernel check
+Checking A273568Block15
+'Sun273568.Batch.valid15' depends on axioms: [propext]
+Passed A273568Block15 12.2 s
+Checking A273568Block16
+'Sun273568.Batch.valid16' depends on axioms: [propext]
+Passed A273568Block16 3.7 s
+Checking A273568Block17
+'Sun273568.Batch.valid17' depends on axioms: [propext]
+Passed A273568Block17 5 s
+Checking A273568Block18
+'Sun273568.Batch.valid18' depends on axioms: [propext]
+Passed A273568Block18 4.2 s
+Checking A273568Block19
+'Sun273568.Batch.valid19' depends on axioms: [propext]
+Passed A273568Block19 7.9 s
+Checking A273568Block20
+'Sun273568.Batch.valid20' depends on axioms: [propext]
+Passed A273568Block20 3 s
+Checking A273568Block21
+'Sun273568.Batch.valid21' depends on axioms: [propext]
+Passed A273568Block21 22.2 s
+Checking A273568Block23
+'Sun273568.Batch.valid23' depends on axioms: [propext]
+Passed A273568Block23 6.6 s
+Checking A273568Block24
+'Sun273568.Batch.valid24' depends on axioms: [propext]
+Passed A273568Block24 11.9 s
+Checking A273568Block25
+'Sun273568.Batch.valid25' depends on axioms: [propext]
+Passed A273568Block25 3 s
+Checking A273568Block26
+'Sun273568.Batch.valid26' depends on axioms: [propext]
+Passed A273568Block26 16.7 s
+Checking A273568Block27
+'Sun273568.Batch.valid27' depends on axioms: [propext]
+Passed A273568Block27 14 s
+Checking A273568Block28
+'Sun273568.Batch.valid28' depends on axioms: [propext]
+Passed A273568Block28 5.5 s
+Checking A273568Block29
+'Sun273568.Batch.valid29' depends on axioms: [propext]
+Passed A273568Block29 15.5 s
+Checking A273568Block30
+'Sun273568.Batch.valid30' depends on axioms: [propext]
+Passed A273568Block30 25 s
+Checking A273568Block31
+'Sun273568.Batch.valid31' depends on axioms: [propext]
+Passed A273568Block31 8.3 s
+Checking A273568Block32
+'Sun273568.Batch.valid32' depends on axioms: [propext]
+Passed A273568Block32 10.3 s
+Checking A273568Block34
+'Sun273568.Batch.valid34' depends on axioms: [propext]
+Passed A273568Block34 6.1 s
+Checking A273568Block36
+'Sun273568.Batch.valid36' depends on axioms: [propext]
+Passed A273568Block36 3.3 s
+Checking A273568Block37
+'Sun273568.Batch.valid37' depends on axioms: [propext]
+Passed A273568Block37 3.9 s
+Checking A273568Block38
+'Sun273568.Batch.valid38' depends on axioms: [propext]
+Passed A273568Block38 11.6 s
+Checking A273568Block39
+'Sun273568.Batch.valid39' depends on axioms: [propext]
+Passed A273568Block39 4.6 s
+Checking A273568Block42
+'Sun273568.Batch.valid42' depends on axioms: [propext]
+Passed A273568Block42 3.7 s
+Checking A273568Block45
+'Sun273568.Batch.valid45' depends on axioms: [propext]
+Passed A273568Block45 9.2 s

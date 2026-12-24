@@ -1,0 +1,3 @@
+'Sun273568.Strips.sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.Strips.sieve (n : ℕ) (hn : 36000000 < n) (h6 : n % 6 = 4) (hd : ¬64 ∣ n) (he : ¬Sun273568.Extra n) :
+  Sun273568.Strips.Covered n

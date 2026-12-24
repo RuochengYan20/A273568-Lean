@@ -1,0 +1,8 @@
+import A273568FieldDefs
+namespace Sun273568.Field
+def dirs29 : List Vec := [(1,12,0),(1,0,12),(1,0,17),(1,17,0),(1,8,15),(1,8,14),(1,15,8),(1,15,21),(1,14,8),(1,14,21),(1,21,15),(1,21,14),(1,11,20),(1,11,9),(1,20,11),(1,20,18),(1,9,11),(1,9,18),(1,18,20),(1,18,9),(1,2,16),(1,2,13),(1,16,2),(1,16,27),(1,13,2),(1,13,27),(1,27,16),(1,27,13),(0,1,12),(0,1,17)]
+set_option maxHeartbeats 30000000 in
+set_option maxRecDepth 12000 in
+theorem ok29 : table 29 dirs29 = true := by decide +kernel
+end Sun273568.Field
+#print axioms Sun273568.Field.ok29

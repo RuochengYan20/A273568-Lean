@@ -1,0 +1,10 @@
+'Sun273568.Field.supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Field.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Field.length_other' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Field.from_survival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Field.to_static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Field.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.Field.select {n m N : ℕ} (he : N + 4 * m ^ 6 = 22 * n) (h : Sun273568.Pattern (Sun273568.Root n m)) :
+  ∃ F ∈ Sun273568.Mark.allFamilies, Sun273568.Field.Ready N F
+Sun273568.Field.conditional (even : Sun273568.EvenOne) (cover : Sun273568.Field.LabelCoverage) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3

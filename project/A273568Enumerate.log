@@ -1,0 +1,4 @@
+'Sun273568.Projective.merge_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Projective.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Projective.length_vectors' depends on axioms: [propext]
+'Sun273568.Projective.finite_covers' depends on axioms: [propext, Classical.choice, Quot.sound]

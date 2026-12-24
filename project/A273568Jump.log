@@ -1,0 +1,3 @@
+'Sun273568.Lines.bans' depends on axioms: [propext]
+'Sun273568.Lines.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Lines.complete' depends on axioms: [propext, Classical.choice, Quot.sound]

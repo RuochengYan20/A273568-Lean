@@ -1,0 +1,4 @@
+'Sun273568.Prune17.large60' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune17.apply_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune17.choice' depends on axioms: [propext, Quot.sound]
+'Sun273568.Prune17.large' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,13 @@
+'Sun273568.Prune17.odd17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune17.odd_multiples_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune17.odd_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune17.scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune17.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.Prune17.odd_multiples_three (n : ℕ) (ho : n % 2 = 1) (hd : 3 ∣ n) (hn : 21724957386 < n) :
+  Rotation273568.Good n
+Sun273568.Prune17.odd_two (n : ℕ) (ho : n % 2 = 1) (hd : n % 3 = 2) (hn : 551389090909 < n) : Rotation273568.Good n
+Sun273568.Prune17.scaled (n k : ℕ) (hn : 551389090909 < n) (hd : ¬64 ∣ n) (hr : n % 3 ≠ 1) :
+  Rotation273568.Good (64 ^ k * n)
+Sun273568.Prune17.conditional (h : Remaining) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
+A273568Odd17 exit=0 seconds=42

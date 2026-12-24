@@ -1,0 +1,31 @@
+Lean kernel check
+Checking A273568Index0
+'Sun273568.Mark.both0' depends on axioms: [propext]
+Passed A273568Index0 3 s
+Checking A273568Index1
+'Sun273568.Mark.both1' depends on axioms: [propext]
+Passed A273568Index1 6.3 s
+Checking A273568Index2
+'Sun273568.Mark.both2' depends on axioms: [propext]
+Passed A273568Index2 6.9 s
+Checking A273568Index3
+'Sun273568.Mark.both3' depends on axioms: [propext]
+Passed A273568Index3 6.4 s
+Checking A273568Index4
+'Sun273568.Mark.both4' depends on axioms: [propext]
+Passed A273568Index4 3.1 s
+Checking A273568Index5
+'Sun273568.Mark.both5' depends on axioms: [propext]
+Passed A273568Index5 8.5 s
+Checking A273568Index6
+'Sun273568.Mark.both6' depends on axioms: [propext]
+Passed A273568Index6 10.6 s
+Checking A273568Index7
+'Sun273568.Mark.both7' depends on axioms: [propext]
+Passed A273568Index7 3.5 s
+Checking A273568Index8
+'Sun273568.Mark.both8' depends on axioms: [propext]
+Passed A273568Index8 8.6 s
+Checking A273568Index9
+'Sun273568.Mark.both9' depends on axioms: [propext]
+Passed A273568Index9 3.4 s

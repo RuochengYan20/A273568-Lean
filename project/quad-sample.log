@@ -1,0 +1,10 @@
+{
+  boxes: 34,
+  failures: 2191,
+  distinct: 1581,
+  max: 1815,
+  median: 1308,
+  min: 1
+}
+after trimming 1181
+box [ 8, -3, -3 ] index 5

@@ -1,0 +1,22 @@
+Lean kernel check
+Checking A273568Heads15
+'Sun273568.Batch.cm15y0' depends on axioms: [propext]
+Passed A273568Heads15 198 s
+Checking A273568Heads16
+'Sun273568.Batch.cm16y0' depends on axioms: [propext]
+Passed A273568Heads16 16.4 s
+Checking A273568Heads17
+'Sun273568.Batch.cm17y0' depends on axioms: [propext]
+Passed A273568Heads17 16.6 s
+Checking A273568Heads18
+'Sun273568.Batch.cm18y0' depends on axioms: [propext]
+Passed A273568Heads18 9.4 s
+Checking A273568Heads19
+'Sun273568.Batch.cm19y0' depends on axioms: [propext]
+Passed A273568Heads19 13.5 s
+Checking A273568Heads20
+'Sun273568.Batch.cm20y0' depends on axioms: [propext]
+Passed A273568Heads20 3.8 s
+Checking A273568Heads21
+'Sun273568.Batch.cm21y0' depends on axioms: [propext]
+Passed A273568Heads21 19.5 s

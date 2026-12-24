@@ -1,0 +1,3 @@
+'Sun273568.Projective.representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Projective.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Projective.equivalent' depends on axioms: [propext, Classical.choice, Quot.sound]

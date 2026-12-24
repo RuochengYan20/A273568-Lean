@@ -1,0 +1,11 @@
+A273568Grid.lean:36:69: warning: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+A273568Grid.lean:36:69: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Sun273568.Grid.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Grid.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.Grid.conditional (tables : Sun273568.Grid.RotationTables) (labelsCovered : Sun273568.Field.LabelCoverage)
+  (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3

@@ -1,0 +1,31 @@
+Lean kernel check
+Checking A273568Mark0
+'Sun273568.Mark.ok0' depends on axioms: [propext]
+Passed A273568Mark0 3.8 s
+Checking A273568Mark1
+'Sun273568.Mark.ok1' depends on axioms: [propext]
+Passed A273568Mark1 11.8 s
+Checking A273568Mark2
+'Sun273568.Mark.ok2' depends on axioms: [propext]
+Passed A273568Mark2 14.9 s
+Checking A273568Mark3
+'Sun273568.Mark.ok3' depends on axioms: [propext]
+Passed A273568Mark3 13.8 s
+Checking A273568Mark4
+'Sun273568.Mark.ok4' depends on axioms: [propext]
+Passed A273568Mark4 4.3 s
+Checking A273568Mark5
+'Sun273568.Mark.ok5' depends on axioms: [propext]
+Passed A273568Mark5 15.1 s
+Checking A273568Mark6
+'Sun273568.Mark.ok6' depends on axioms: [propext]
+Passed A273568Mark6 16.6 s
+Checking A273568Mark7
+'Sun273568.Mark.ok7' depends on axioms: [propext]
+Passed A273568Mark7 3.6 s
+Checking A273568Mark8
+'Sun273568.Mark.ok8' depends on axioms: [propext]
+Passed A273568Mark8 12.7 s
+Checking A273568Mark9
+'Sun273568.Mark.ok9' depends on axioms: [propext]
+Passed A273568Mark9 3.8 s

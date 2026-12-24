@@ -1,0 +1,2 @@
+'Sun273568.Panels.gives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Panels.conclude' depends on axioms: [propext, Classical.choice, Quot.sound]

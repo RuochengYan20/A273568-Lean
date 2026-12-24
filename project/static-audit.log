@@ -1,0 +1,10 @@
+'Sun273568.Mark.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Mark.unique' depends on axioms: [propext, Quot.sound]
+'Sun273568.Mark.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Mark.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.Mark.entry (F : Sun273568.Mark.Family) (N : ℕ) (t : ℤ) (cover : Sun273568.Mark.Covers F N t)
+  (x v : Sun273568.Vec) (hx : x ∈ Sun273568.Mark.book0.reps) (hv : Sun273568.Walk.Valid N v)
+  (h2 : Sun273568.Mark.Represents 2 1 (0, 1, 1) v) (h11 : Sun273568.Mark.Represents 11 t x v) :
+  ∃ g ∈ Sun273568.Walk.catalog, Sun273568.Walk.Enter N g
+Sun273568.Mark.conditional (even : Sun273568.EvenOne) (cover : Sun273568.Mark.StaticCoverage) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3

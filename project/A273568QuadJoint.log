@@ -1,0 +1,8 @@
+'Sun273568.Quad.included8' depends on axioms: [propext]
+'Sun273568.Quad.first8' depends on axioms: [propext, Quot.sound]
+'Sun273568.Quad.conditional_union' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.Quad.conditional_union (h1 : DataFor set1 17 19 dirs17 dirs19) (h2 : DataFor set2 17 23 dirs17 dirs23)
+  (h3 : DataFor set3 17 29 dirs17 dirs29) (h5 : DataFor set5 19 23 dirs19 dirs23)
+  (h6 : DataFor set6 19 29 dirs19 dirs29) (h8 : Outstanding8) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
+A273568QuadJoint exit=0 peak=11261MB seconds=28.9

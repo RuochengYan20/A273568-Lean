@@ -1,0 +1,48 @@
+{"mod": "A273568QuadMoves1", "skipped": false, "sec": 54.92, "rss_mb": 1987.5, "rc": 0, "stdout": "'Sun273568.Quad.Prune1.moves_ok' depends on axioms: [propext, Quot.sound]", "stderr": ""}
+{"mod": "A273568QuadLayers1", "skipped": false, "sec": 1.35, "rss_mb": 1312.5, "rc": 1, "stdout": "/home/qsmx/\u6587\u6863/leanofyan/a273568-research-25uuky3a/A273568/project/A273568QuadLayers1.lean:8:3: error(lean.invalidDottedIdent): Invalid dotted identifier notation: The expected type of `.node`\n  QuadLayer\nis not of the form `C ...` or `... \u2192 C ...` where C is a constant\n/home/qsmx/\u6587\u6863/leanofyan/a273568-research-25uuky3a/A273568/project/A273568QuadLayers1.lean:11:3: error(lean.invalidDottedIdent): Invalid dotted identifier notation: The expected type of `.node`\n  QuadLayer\nis not of the form `C ...` or `... \u2192 C ...` where C is a constant\n/home/qsmx/\u6587\u6863/leanofyan/a273568-research-25uuky3a/A273568/project/A273568QuadLayers1.lean:14:3: error(lean.invalidDottedIdent): Invalid dotted identifier notation: The expected type of `.node`\n  QuadLayer\nis not of the form `C ...` or `... \u2192 C ...` where C is a constant\n/home/qsmx/\u6587\u6863/leanofyan/a273568-research-25uuky3a/A273568/project/A273568QuadLayers1.lean:17:3: error(lean.invalidDottedIdent): Invalid dotted identifier notation: The expected type of `.node`\n  QuadLayer\nis not of the form `C ...` or `... \u2192 C ...` where C is a constant\n/home/qsmx/\u6587\u6863/leanofyan/a273568-research-25uuky3a/A273568/project/A273568QuadLayers1.lean:20:3: error(lean.invalidDottedIdent): Invalid dotted identifier notation: The expected type of `.node`\n  QuadLayer\nis not of the form `C ...` or `... \u2192 C ...` where C is a constant", "stderr": "Command exited with non-zero status 1"}
+{"mod": "A273568QuadMoves1", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadLayers1", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadCut1r0x1a", "skipped": false, "sec": 10.21, "rss_mb": 1508.4, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x1b", "skipped": false, "sec": 10.29, "rss_mb": 1529.0, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x1", "skipped": false, "sec": 0.38, "rss_mb": 424.2, "rc": 1, "stdout": "/home/qsmx/\u6587\u6863/leanofyan/a273568-research-25uuky3a/A273568/project/A273568QuadCut1r0x1.lean:1:0: error: unknown module prefix 'A273568QuadCut1r0x1c'\n\nNo directory 'A273568QuadCut1r0x1c' or file 'A273568QuadCut1r0x1c.olean' in the search path entries:\n/tmp/a273568-data.h67LRb\n/tmp/a273568-lake.3bdKcG/.lake/packages/Cli/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/batteries/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/Qq/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/aesop/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/proofwidgets/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/importGraph/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/LeanSearchClient/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/plausible/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/packages/mathlib/.lake/build/lib/lean\n/tmp/a273568-lake.3bdKcG/.lake/build/lib/lean\n/tmp/a273568-lean.uH0aNs/lean-4.33.1-linux/lib/lean\n/tmp/a273568-lean.uH0aNs/lean-4.33.1-linux/lib/lean", "stderr": "Command exited with non-zero status 1"}
+{"mod": "A273568QuadMoves1", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadLayers1", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadCut1r0x0", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadCut1r0x1a", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadCut1r0x1b", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadCut1r0x1c", "skipped": true, "sec": 0.0, "rss_mb": 0, "rc": 0}
+{"mod": "A273568QuadCut1r0x2c", "skipped": false, "sec": 10.58, "rss_mb": 1555.6, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x2a", "skipped": false, "sec": 10.86, "rss_mb": 1560.3, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x2b", "skipped": false, "sec": 12.85, "rss_mb": 1612.8, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x5", "skipped": false, "sec": 19.02, "rss_mb": 1485.9, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x3", "skipped": false, "sec": 23.43, "rss_mb": 1573.4, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x4", "skipped": false, "sec": 34.45, "rss_mb": 1593.7, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x8a", "skipped": false, "sec": 21.08, "rss_mb": 1623.7, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x6", "skipped": false, "sec": 39.11, "rss_mb": 1583.5, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x8b", "skipped": false, "sec": 8.31, "rss_mb": 1443.2, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x7", "skipped": false, "sec": 41.66, "rss_mb": 1694.7, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x8c", "skipped": false, "sec": 14.26, "rss_mb": 1600.7, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x9a", "skipped": false, "sec": 11.4, "rss_mb": 1699.6, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x9b", "skipped": false, "sec": 12.36, "rss_mb": 1570.9, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x9c", "skipped": false, "sec": 16.65, "rss_mb": 1577.3, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x0", "skipped": false, "sec": 8.1, "rss_mb": 1322.2, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x11", "skipped": false, "sec": 29.41, "rss_mb": 1559.7, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x1", "skipped": false, "sec": 12.25, "rss_mb": 1367.6, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x2", "skipped": false, "sec": 10.74, "rss_mb": 1390.2, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x3", "skipped": false, "sec": 6.46, "rss_mb": 1365.3, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x10", "skipped": false, "sec": 46.04, "rss_mb": 1742.8, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x5", "skipped": false, "sec": 4.24, "rss_mb": 1317.0, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x4", "skipped": false, "sec": 6.03, "rss_mb": 1348.6, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x6", "skipped": false, "sec": 6.41, "rss_mb": 1347.3, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x7", "skipped": false, "sec": 7.39, "rss_mb": 1386.4, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x8", "skipped": false, "sec": 7.12, "rss_mb": 1349.5, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x11", "skipped": false, "sec": 4.74, "rss_mb": 1342.4, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x10", "skipped": false, "sec": 8.62, "rss_mb": 1385.6, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r1x9", "skipped": false, "sec": 11.33, "rss_mb": 1562.5, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r3", "skipped": false, "sec": 3.09, "rss_mb": 1315.2, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r2", "skipped": false, "sec": 10.86, "rss_mb": 1500.6, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x1", "skipped": false, "sec": 3.57, "rss_mb": 1305.7, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x2", "skipped": false, "sec": 3.58, "rss_mb": 1306.1, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x8", "skipped": false, "sec": 3.65, "rss_mb": 1315.1, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadCut1r0x9", "skipped": false, "sec": 2.37, "rss_mb": 1312.9, "rc": 0, "stdout": "", "stderr": ""}
+{"mod": "A273568QuadDone1", "skipped": false, "sec": 72.46, "rss_mb": 6799.9, "rc": 0, "stdout": "'Sun273568.Quad.Prune1.data_done' depends on axioms: [propext, Classical.choice, Quot.sound]\nSun273568.Quad.Prune1.data_done : DataFor set1 17 19 dirs17 dirs19", "stderr": ""}

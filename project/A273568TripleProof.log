@@ -1,0 +1,4 @@
+A273568TripleProof.lean:6:9: warning: Ambiguous namespace `Field`: it is interpreted as `_root_.Sun273568.Field` because this `open` occurs inside `namespace Sun273568.Triples`, while `_root_.Field` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.Sun273568.Field`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+'Sun273568.Triples.tiling' depends on axioms: [propext, Classical.choice, Quot.sound]

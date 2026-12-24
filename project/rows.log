@@ -1,0 +1,7 @@
+Lean kernel check
+Checking A273568Rows27
+'Sun273568.Batch.band27' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed A273568Rows27 2.4 s
+Checking A273568Rows45
+'Sun273568.Batch.band45' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed A273568Rows45 2.4 s

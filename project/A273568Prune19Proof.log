@@ -1,0 +1,4 @@
+'Sun273568.Prune19.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune19.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.Prune19.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+A273568Prune19Proof exit=0 seconds=122.5

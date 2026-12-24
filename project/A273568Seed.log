@@ -1,0 +1,77 @@
+A273568Seed.lean:75:13: warning: This simp argument is unused:
+  e7
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e47, e53, e61, e73, e79, e83, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:16: warning: This simp argument is unused:
+  e47
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e53, e61, e73, e79, e83, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:20: warning: This simp argument is unused:
+  e53
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e61, e73, e79, e83, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:24: warning: This simp argument is unused:
+  e61
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e73, e79, e83, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:28: warning: This simp argument is unused:
+  e73
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e79, e83, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:32: warning: This simp argument is unused:
+  e79
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e73, e83, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:36: warning: This simp argument is unused:
+  e83
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e73, e79, e137, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:40: warning: This simp argument is unused:
+  e137
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e73, e79, e83, e149, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:45: warning: This simp argument is unused:
+  e149
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e73, e79, e83, e137, e181, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:50: warning: This simp argument is unused:
+  e181
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e73, e79, e83, e137, e149, e241] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+A273568Seed.lean:75:55: warning: This simp argument is unused:
+  e241
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [cost, e7, e47, e53, e61, e73, e79, e83, e137, e149, e181] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`

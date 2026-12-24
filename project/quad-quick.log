@@ -1,0 +1,7 @@
+{"fam":1,"p":17,"q":19,"states":8372160,"nodes":4924,"leaves":3711,"used":472048,"options":223440,"initial":59761,"rounds":[50711,7718,1036,30],"kept":266,"arcs":532,"setup":0.109,"geom":2.316,"seconds":2.389}
+{"fam":2,"p":17,"q":23,"states":12161664,"nodes":4924,"leaves":3711,"used":570671,"options":266000,"initial":77167,"rounds":[69070,7398,426,9],"kept":264,"arcs":528,"setup":0.098,"geom":2.741,"seconds":2.843}
+{"fam":3,"p":17,"q":29,"states":19167840,"nodes":4924,"leaves":3711,"used":669487,"options":329840,"initial":97520,"rounds":[88850,8022,362,14],"kept":272,"arcs":544,"setup":0.115,"geom":3.646,"seconds":3.755}
+{"fam":5,"p":19,"q":23,"states":15102720,"nodes":4924,"leaves":3711,"used":623010,"options":294000,"initial":107081,"rounds":[88419,15689,2403,202,11],"kept":357,"arcs":714,"setup":0.087,"geom":3.213,"seconds":3.324}
+{"fam":6,"p":19,"q":29,"states":23803200,"nodes":4924,"leaves":3711,"used":739494,"options":364560,"initial":206319,"rounds":[155480,37550,10719,2026,135,3],"kept":406,"arcs":812,"setup":0.107,"geom":4.068,"seconds":4.321}
+{"fam":8,"p":23,"q":29,"states":34577280,"nodes":4924,"leaves":3711,"used":881089,"options":434000,"initial":191267,"rounds":[162331,25919,2585,107,10],"kept":315,"arcs":630,"setup":0.127,"geom":6.163,"seconds":6.399}
+All requested stored arcs matched. Seconds 23.033

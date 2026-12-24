@@ -1,0 +1,21 @@
+Lean kernel check
+Checking A273568FieldDefs
+Passed A273568FieldDefs 4.3 s
+Checking A273568Field3
+'Sun273568.Field.ok3' does not depend on any axioms
+Passed A273568Field3 4.5 s
+Checking A273568Field5
+'Sun273568.Field.ok5' does not depend on any axioms
+Passed A273568Field5 4.3 s
+Checking A273568Field17
+'Sun273568.Field.ok17' does not depend on any axioms
+Passed A273568Field17 6.6 s
+Checking A273568Field19
+'Sun273568.Field.ok19' does not depend on any axioms
+Passed A273568Field19 7.7 s
+Checking A273568Field23
+'Sun273568.Field.ok23' does not depend on any axioms
+Passed A273568Field23 10.2 s
+Checking A273568Field29
+'Sun273568.Field.ok29' does not depend on any axioms
+Passed A273568Field29 17 s

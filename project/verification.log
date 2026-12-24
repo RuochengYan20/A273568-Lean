@@ -1,0 +1,74 @@
+Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking A273568Data
+'Sun273568.D.computed' depends on axioms: [propext]
+Passed in 21.5 seconds
+Checking A273568Range
+'Sun273568.D.direct_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed in 26.3 seconds
+Checking A273568Cycles
+'Sun273568.checked' does not depend on any axioms
+Passed in 6.9 seconds
+Checking A273568Sieve
+'Sun273568.residue_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed in 9.2 seconds
+Checking A273568Witnesses
+'Sun273568.records_ok' depends on axioms: [propext]
+Passed in 40.2 seconds
+Checking A273568Legendre
+Passed in 48.3 seconds
+Checking A273568Primitives
+'Sun273568.primitive_two_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed in 28.6 seconds
+Checking A273568Axis
+'Sun273568.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Passed in 36.9 seconds
+Checking A273568Verified
+'OMAmo302507R1H1Legendre.legendre_three_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.primitive_two_mod_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.residue_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.start_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.checked' does not depend on any axioms
+'Sun273568.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.trapped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.records_ok' depends on axioms: [propext]
+'Sun273568.provided_witness' depends on axioms: [propext, Quot.sound]
+'Sun273568.spread_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rotation273568.of_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.fits_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.pruning_sound' does not depend on any axioms
+'Sun273568.D.direct_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.D.first_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.D.certified_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.D.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.D.remaining (intervals : Sun273568.IntervalCoverage) (even : Sun273568.EvenCoverage)
+  (graph : Sun273568.GraphCoverage) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
+'Sun273568.D.eligible_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.D.sparse_assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.D.sparse_assembly (sparse : Sun273568.D.SparseCoverage) (even : Sun273568.EvenCoverage)
+  (graph : Sun273568.D.LocalGraph) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
+Passed in 40 seconds
+
+Additional modules checked separately using the same module directory and Lean version.
+
+A273568Odd (exit 0)
+'Sun273568.D.odd_to_100M' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+A273568Transport (exit 0)
+'Sun273568.RotationStep.reverse' depends on axioms: [propext]
+'Sun273568.RotationStep.norm' depends on axioms: [propext]
+'Sun273568.RotationStep.transport_line' depends on axioms: [propext]
+'Sun273568.RotationStep.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+A273568Result (exit 0)
+'Sun273568.D.verified_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sun273568.D.conditional_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+Sun273568.D.verified_families (n k : ℕ)
+  (h : n ≤ 36000000 ∨ n % 2 = 1 ∧ n ≤ 100000000 ∨ Sun273568.Extra n ∨ n ∈ List.map Sun273568.wn Sun273568.records) :
+  ∃ w x y z,
+    w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑(64 ^ k * n) ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
+Sun273568.D.conditional_result (residual : Sun273568.D.Residual) (even : Sun273568.EvenCoverage)
+  (graph : Sun273568.D.LocalGraph) (n : ℕ) :
+  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
