@@ -115,6 +115,10 @@ Measured on a single $15.3\,\text{GiB}$ Linux laptop (Intel Core i5-1035G1, 4 co
 
 Top-level assembly `A273568Complete.lean` verified in **16.31 s** (7.24 GiB peak RSS).
 
+## Acknowledgements
+
+Thank you to [@QSMX816](https://github.com/QSMX816) for helping formalise the proof of A273568 in Lean 4.
+
 ## License
 
 Released under the [Apache License 2.0](LICENSE).
