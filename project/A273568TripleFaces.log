@@ -1,4 +1,0 @@
-'Sun273568.Triples.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Triples.locate' depends on axioms: [propext, Quot.sound]
-'Sun273568.Triples.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
-A273568TripleFaces exit=0 seconds=123.8

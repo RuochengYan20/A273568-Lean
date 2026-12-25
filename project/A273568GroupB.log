@@ -1,5 +1,0 @@
-'Sun273568.Panels.done73' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Panels.done79' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Panels.done83' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Panels.done137' depends on axioms: [propext, Classical.choice, Quot.sound]
-A273568GroupB exit=0 seconds=51.8

@@ -1,4 +1,0 @@
-'Sun273568.Batch.residual_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Batch.remaining_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-Sun273568.Batch.remaining_two (even : Sun273568.EvenCoverage) (graph : Sun273568.D.LocalGraph) (n : ℕ) :
-  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3

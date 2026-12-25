@@ -1,2 +1,0 @@
-'Sun273568.Strips.scan_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Strips.chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,1 +1,0 @@
-Altered one target key in a separate copy of A273568Walk1.lean. The scanner rejected the copy with AssertionError and exit 1.

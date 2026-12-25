@@ -1,5 +1,0 @@
-'Sun273568.Lines.total' depends on axioms: [propext, Quot.sound]
-'Sun273568.Lines.listed_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Lines.seeds' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Lines.solve_label' depends on axioms: [propext, Quot.sound]
-'Sun273568.Lines.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]

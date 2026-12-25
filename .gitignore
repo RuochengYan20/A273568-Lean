@@ -1,1 +1,23 @@
+# Lake & Lean build artifacts
 .lake/
+build/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.c
+*.o
+*.trace
+
+# Auto-generated four-prime certificate modules (reproduced deterministically via scripts/)
+src/A273568QuadGeo*.lean
+src/A273568QuadMoves*.lean
+src/A273568QuadLayers*.lean
+src/A273568QuadCut*.lean
+src/A273568QuadFacesFamily*.lean
+src/A273568QuadDone*.lean
+
+# Local logs & OS files
+*.tmp
+__pycache__/
+.DS_Store

@@ -1,3 +1,0 @@
-'Sun273568.Quad.terminal' depends on axioms: [propext, Quot.sound]
-'Sun273568.Quad.branch' depends on axioms: [propext, Quot.sound]
-A273568QuadBridge exit=0 peak=2088MB seconds=14.7

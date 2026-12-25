@@ -1,5 +1,0 @@
-A273568QuadCoverage.lean:70:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
-
-Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
-'Sun273568.Quad.solve' depends on axioms: [propext, Classical.choice, Quot.sound]
-A273568QuadCoverage exit=0 peak=8563MB seconds=35.6

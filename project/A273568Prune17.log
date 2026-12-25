@@ -1,8 +1,0 @@
-'Sun273568.Prune17.geometry' depends on axioms: [propext]
-'Sun273568.Prune17.sweep0' depends on axioms: [propext]
-'Sun273568.Prune17.sweep1' depends on axioms: [propext]
-'Sun273568.Prune17.stored' depends on axioms: [propext]
-'Sun273568.Prune17.first_family' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Prune17.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
-Sun273568.Prune17.first_family : Solved set0
-A273568Prune17 exit=0 seconds=35.5

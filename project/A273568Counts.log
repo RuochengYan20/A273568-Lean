@@ -1,2 +1,0 @@
-'Sun273568.Projective.sizes' depends on axioms: [propext, Quot.sound]
-'Sun273568.Projective.total' depends on axioms: [propext, Quot.sound]

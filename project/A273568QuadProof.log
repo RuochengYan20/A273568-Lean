@@ -1,2 +1,0 @@
-'Sun273568.Quad.bit_miss' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Quad.tiling' depends on axioms: [propext, Classical.choice, Quot.sound]

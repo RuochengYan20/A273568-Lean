@@ -1,8 +1,0 @@
-'Sun273568.Walk.checked_all' depends on axioms: [propext]
-'Sun273568.Walk.trap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Walk.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Walk.local_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.Walk.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
-Sun273568.Walk.bound (N : ℕ) (h : ∃ g ∈ Sun273568.Walk.catalog, Sun273568.Walk.Enter N g) : N ≤ 131205
-Sun273568.Walk.conditional (even : Sun273568.EvenOne) (cover : Sun273568.Walk.FailedLiftEntry) (n : ℕ) :
-  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3

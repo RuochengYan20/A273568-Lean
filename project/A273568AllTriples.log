@@ -1,8 +1,0 @@
-'Sun273568.AllTriples.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Sun273568.AllTriples.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
-Sun273568.AllTriples.odd (n m : ℕ) (ho : n % 2 = 1) (hl : 131205 + 4 * m ^ 6 < 22 * n) (hb : 260 * m ^ 6 ≤ 22 * n)
-  (hu : m % 11 ≠ 0) (h3 : Root n m 3 true) (h5 : Root n m 5 true)
-  (hp : Root n m 17 true ∨ Root n m 19 true ∨ Root n m 23 true ∨ Root n m 29 true) : Rotation273568.Good n
-Sun273568.AllTriples.conditional (h : Quads) (n : ℕ) :
-  ∃ w x y z, w ^ 2 + x ^ 2 + y ^ 2 + z ^ 2 = ↑n ∧ 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z ∧ ∃ m, w + x + 2 * y - 4 * z = 2 * ↑m ^ 3
-A273568AllTriples exit=0 peak=10911MB seconds=33
